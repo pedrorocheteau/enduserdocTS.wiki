@@ -1,4 +1,4 @@
-Welcome to the enduserdocTS wiki!
+# Welcome to the enduserdocTS wiki!
 
 This is where I will be adding all the end-user documentation that I authored or contributed whilst working @ Tymeshift from 2021 until 2022. 
 
@@ -7,7 +7,7 @@ This documentation will all be from the public [HelpCenter](https://support.tyme
 Some of the articles might look different now, and my picture and name will most likely not be associated with the articles anymore.
 However, I certify that this documentation was written by me, or partially written in the case of collaborative articles.
 
-Here is a list of all the articles which I authored:
+## Here is a list of all the articles which I authored:
 * https://support.tymeshift.com/hc/en-us/articles/4426099603603
 * https://support.tymeshift.com/hc/en-us/articles/4419677103123
 * https://support.tymeshift.com/hc/en-us/articles/4418033468691
@@ -17,7 +17,7 @@ Here is a list of all the articles which I authored:
 * https://support.tymeshift.com/hc/en-us/articles/4412271986963
 * https://support.tymeshift.com/hc/en-us/articles/360034040933
 
-Here is a list of all the articles that I partially wrote:
+## Here is a list of all the articles that I partially wrote:
 * https://support.tymeshift.com/hc/en-us/articles/360026740533
 * https://support.tymeshift.com/hc/en-us/articles/360019998653
 * https://support.tymeshift.com/hc/en-us/articles/115004066133
