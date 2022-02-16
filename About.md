@@ -35,8 +35,6 @@ The topics of the articles are very varied.
 
 Tymeshift is a modern WFM software solution that integrates exclusively with Zendesk.
 
-![Tymeshift_Website_thumbnail_share](https://user-images.githubusercontent.com/99834003/154351561-25314a9f-fcfe-41f2-98c6-68b5332218a5.jpeg)
-
 I hope you enjoy the documentation. 
 
 Thank you! 
