@@ -18,4 +18,33 @@
 
 ## Check your Subscription & Billing
 
+![Screen Recording 17-02-2022 at 13 01](https://user-images.githubusercontent.com/99834003/154487076-6fe59e66-ae4f-4557-8774-5c6783f32170.gif)
+
+## Install and Authorize Tymeshift for Zendesk Chat App
+
+![Screen Recording 17-02-2022 at 13 03 (1)](https://user-images.githubusercontent.com/99834003/154487589-5ea7eda3-cdca-421f-865c-2486c4e9a3a2.gif)
+
+## Handled Tickets
+
+![Screen Recording 17-02-2022 at 13 07](https://user-images.githubusercontent.com/99834003/154488220-35e0441f-139d-47d7-9477-3b2438cdf4ef.gif)
+
+## Use Task Lock
+
+![Screen Recording 17-02-2022 at 14 06 (1)](https://user-images.githubusercontent.com/99834003/154498386-3d4f99bb-f82d-46c6-8117-74cc729bbb6e.gif)
+
+## Schedule Adherence
+
+![Screen Recording 17-02-2022 at 14 11 (1)](https://user-images.githubusercontent.com/99834003/154499387-0dddd2e3-999b-4aaa-a1a8-73f58ebd0686.gif)
+
+## Roles in Tymeshift
+
+![Screen Recording 17-02-2022 at 14 13](https://user-images.githubusercontent.com/99834003/154499832-a6d20e8b-76bb-48d4-938f-c3530a5a61c5.gif)
+
+## Unassigned shifts
+
+![Screen Recording 17-02-2022 at 14 16 (1)](https://user-images.githubusercontent.com/99834003/154500241-9dc3c6ce-62c8-4442-add4-3bf02411d308.gif)
+
+## Manage Notes in Schedule
+
+![Screen Recording 17-02-2022 at 14 19 (1)](https://user-images.githubusercontent.com/99834003/154500974-11f7f81f-06b2-47dd-b285-19a32ca02cd2.gif)
 
