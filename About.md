@@ -4,6 +4,8 @@ This is where I will be adding all the end-user documentation that I authored or
 
 This documentation will all be from the public [HelpCenter](https://support.tymeshift.com/hc/en-us).
 
+The company uses Zendesk Guide for all their end-user documentation. 
+
 Some of the articles might look different now, and my picture and name will most likely not be associated with the articles anymore.
 However, I certify that this documentation was written by me, or partially written in the case of collaborative articles.
 
