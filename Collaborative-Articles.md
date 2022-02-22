@@ -48,3 +48,8 @@
 
 ![Screen Recording 17-02-2022 at 14 19 (1)](https://user-images.githubusercontent.com/99834003/154500974-11f7f81f-06b2-47dd-b285-19a32ca02cd2.gif)
 
+## Reauthorizing Tymeshift with Zendesk
+
+![Screen Recording 22-02-2022 at 11 24 (1)](https://user-images.githubusercontent.com/99834003/155123169-e65abc29-7d02-4ff9-bfba-90fbfdfe1afe.gif)
+
+
