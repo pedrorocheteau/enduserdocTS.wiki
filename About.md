@@ -32,6 +32,7 @@ However, I certify that this documentation was written by me, or partially writt
 * https://support.tymeshift.com/hc/en-us/articles/360004015034
 * https://support.tymeshift.com/hc/en-us/articles/115004054753
 * https://support.tymeshift.com/hc/en-us/articles/360025506613
+* https://support.tymeshift.com/hc/en-us/articles/115004130554
 
 The topics of the articles are very varied. 
 
