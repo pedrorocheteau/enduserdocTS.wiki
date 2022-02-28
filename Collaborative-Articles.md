@@ -52,4 +52,11 @@
 
 ![Screen Recording 22-02-2022 at 11 24 (1)](https://user-images.githubusercontent.com/99834003/155123169-e65abc29-7d02-4ff9-bfba-90fbfdfe1afe.gif)
 
+## General Tasks
+
+![Screen Recording 28-02-2022 at 12 41-min](https://user-images.githubusercontent.com/99834003/155985615-e63a05b2-d5e2-481b-bc2b-c7dbbb1d81e5.gif)
+
+## Agent Permissions 
+
+![Screen Recording 28-02-2022 at 12 39-min](https://user-images.githubusercontent.com/99834003/155985647-113af424-27bb-4916-98bc-f3d315931bee.gif)
 
