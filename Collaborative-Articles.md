@@ -60,3 +60,20 @@
 
 ![Screen Recording 28-02-2022 at 12 39-min](https://user-images.githubusercontent.com/99834003/155985647-113af424-27bb-4916-98bc-f3d315931bee.gif)
 
+## Tymeshift requirements
+
+![Screen Recording 01-03-2022 at 17 56](https://user-images.githubusercontent.com/99834003/156222975-b1a26985-309f-4745-a3b4-b6195087e54b.gif)
+
+## Time Off Reasons
+
+![Screen Recording 01-03-2022 at 18 08-min](https://user-images.githubusercontent.com/99834003/156224845-a8c88181-9ef0-4fe0-a7d4-8c5401fc9813.gif)
+
+## Locations
+
+![Screen Recording 01-03-2022 at 18 29-min](https://user-images.githubusercontent.com/99834003/156227894-febdea8d-c820-4e9f-b4c9-73a69889a9d3.gif)
+
+## Who's Working
+
+![Screen Recording 01-03-2022 at 18 40](https://user-images.githubusercontent.com/99834003/156229251-9ecba48d-8bde-467d-8ec7-b51260cce42c.gif)
+
+
